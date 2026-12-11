@@ -39,7 +39,7 @@ dev = [
   "python-semantic-release==10.7.0",
   "ruff==0.17.6",
   "sybil==10.2.0",
-  "ty==0.0.111",
+  "ty==0.0.112",
 ]
 
 [tool.ruff]
